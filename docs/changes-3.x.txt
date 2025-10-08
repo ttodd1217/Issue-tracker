@@ -1,0 +1,534 @@
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+CHANGE LOG
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-10-0 (2022-09-09)
+
+    Increase maximum length of multilined fields up to 10000 characters
+    Improve accounts limit processing
+    Bugfix: avoid duplicates in the records list
+    Open attachments inline
+    Security: do not reveal installed eTraxis version
+    Support for 2FA
+    Disable autocomplete on the login page
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-9-1 (2017-10-02)
+
+    Expand textarea width.
+    Preserve file extension when attaching.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-9-0 (2017-03-31)
+
+    Fix #11: Dropdown is broken in IE7 compatibility mode
+    Sync up the database schema with 4.0
+    Update Portuguese translation.
+    PHP Notice: Use of undefined constant MYSQL_BOTH - assumed 'MYSQL_BOTH'
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-8-1 (2015-04-05)
+
+    Fix #8: Can't enter minimum value to "date" field
+    Fix #9: PHP Deprecated: The mysql extension is deprecated and will be removed in the future
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-8-0 (2015-04-02)
+
+    Fix #6: Some more indexes
+    Fix #7: Search in PostgreSQL is case-sensitive
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Changes integrated in MAIN_3-7-0 (2015-02-21)
+
+    Issue 377: error in value_find_multilined for Oracle
+    Issue 378: export to XML - "checkbox" default value is not exported
+    Fix #1: custom filter doesn't work with Oracle
+    Fix #3: Default value for Date fields not working when changing state
+    Fix #4: SQL optimalization - some indexes
+    Fix #5: SQL optimalization - record search
+    Make last responsible a default one.
+    PHP Notice: Undefined index: attachfile
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-17 (2013-04-24)
+
+    Issue 374: Oracle Text Search Function only works if no UPPERCASE is used
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-16 (2013-01-26)
+
+    Issue 350: Themes - Duplicate Default Values in config.php and engine\themes.php
+    Issue 362: Patch for /src/engine/res/polish.php
+    Issue 364: Poor performance on MS SQL 2008 with many user-defined columns in view
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-15 (2012-07-12)
+
+    Issue 343: Improve list of records query by using database cache.
+
+Bug fixes integrated in MAIN_3-6-15 (2012-07-12)
+
+    Issue 342: Error when importing site's bug.xml
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-14 (2012-03-17)
+
+    Issue 330: Metrics chart is broken in some versions of IE.
+    Issue 331: eTraxis is proned to "session fixation" attacks.
+    Issue 332: Some ISPs change issued dynamic IPs too often, which cause logout each time IP is changed.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-13 (2012-02-21)
+
+    Issue 328: Values of cloned records sometimes are corrupted when changing a state.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-12 (2011-11-29)
+
+    Issue 325: List of columns disappears in IE8
+    Issue 326: Group is not displayed when contain ampersand in the name
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-11 (2011-11-20)
+
+    Issue 324: Can't log in eTraxis with LDAP account
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-10 (2011-11-16)
+
+    Issue 323: Can't log in eTraxis running on MSSQL
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-9 (2011-11-14)
+
+    Updated translations.
+    Search in numeric custom fields.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-8 (2011-11-07)
+
+    Issue 182: Reopening of closed record.
+    Issue 210: Attaching subrecords - usability issue
+    Issue 322: Change password storing mechanism from MD5 to SHA1
+
+Bug fixes integrated in MAIN_3-6-8 (2011-11-07)
+
+    Issue 321: PHP Notice: Undefined index: eTraxis_ThemeName
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-7 (2011-10-21)
+
+    Issue 285: Display timestamps using user's local time zone.
+
+Bug fixes integrated in MAIN_3-6-7 (2011-10-21)
+
+    Issue 319: After a theme has been changed, pages are still displayed using the previous one.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-6 (2011-10-01)
+
+    Issue 314: Global variable $locale_info was used before it was defined.
+    Issue 315: Ex assignee of a record should not receive notification of each record's event.
+    Issue 316: Current user should be default assignee when no assignee group is defined in the template.
+    Issue 317: Sometimes user cannot log in at all, until he clears cookies in his browser.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-5 (2011-08-22)
+
+    Issue 97: RSS feeds for record changes.
+    Issue 223: Auto Refresh of /records/index.php
+    Issue 298: Implement restriction for total attachments size.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-4 (2011-07-31)
+
+    Issue 205: export-import issue
+    Issue 290: Export-import issues
+    Issue 291: Default value in recordtemplate incomplete after Import when german special chars are used (ä,ö,ü...)
+    Issue 305: Restrictions on amount of templates and accounts are ignored on import.
+    Issue 312: After import of template, multilined textfield length property gets filled into pcre field
+    Issue 313: JavaScript error on project view page: Uncaught SyntaxError: Unexpected token ILLEGAL
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-3 (2011-07-21)
+
+    Issue 297: Add support for database transactions where possible
+    Issue 300: Files upload should work via AJAX too.
+    Issue 309: Make default "root" user unremovable.
+
+Bug fixes integrated in MAIN_3-6-3 (2011-07-21)
+
+    Issue 239: When adding too big attachments, record saved without attachment, but no error message
+    Issue 311: Can't login using Chrome
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-2 (2011-07-03)
+
+    Issue 302: Add "clock" animation when data are submitted and eTraxis UI is temporarily disabled while processing.
+    Issue 303: Add dedicated column for "enabled/disabled" status to lists of filters and subscriptions.
+
+Bug fixes integrated in MAIN_3-6-2 (2011-07-03)
+
+    Issue 94: Values of restricted fields are still accessible via custom view.
+    Issue 306: Huge delays on filter modification when total amount of users is several hundreds.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-6-1 (2011-06-19)
+
+    Issue 292: Template permissions are not saved.
+    Issue 293: PHP Warning: DOMDocument::loadXML(): EntityRef: expecting ';'
+    Issue 294: Dates are typed in wrong format in Australian English locale.
+    Issue 301: Single project/single template are not ignored on subrecord creation.
+    Issue 308: Comment box in the "Postpone" dialog doesn't get focus.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-6-0 (2011-05-27)
+
+    Issue 61: More details in generated notifications
+
+Bug fixes integrated in MAIN_3-6-0 (2011-05-27)
+
+    Issue 288: [JavaScript] Uncaught ReferenceError: tabinit is not defined
+    Issue 289: Notification has broken subject if record's description is quite long.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-5-8 (2011-05-22)
+
+    Upgrade JQuery up to version 1.6.1.
+    Upgrade JQuery UI up to version 1.8.13.
+    Upgrade jqPlot up to version 1.0.0b1.
+
+Bug fixes integrated in MAIN_3-5-8 (2011-05-22)
+
+    Cosmetic changes.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-5-7 (2011-05-05)
+
+    Issue 279: Troubles with non english encoding of alert windows text in IE
+    Issue 280: Counters for tabs are not updated
+    Issue 281: Subscribed section of Subscribe Other screen does not update view
+    Issue 282: Links to records (rec#) are not highlighted.
+    Issue 283: PHP Warning: insert or update on table "tbl_reminders" violates foreign key constraint "fk_reminders_state_id"
+    Issue 284: PHP Notice: Permission denied in /logon/login.php
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-5-6 (2011-04-16)
+
+    Issue 272: Template removal causes PHP warnings.
+    Issue 273: Project removal causes PHP warnings.
+    Issue 274: Used fields cannot be removed.
+    Issue 276: PHP Notice: Undefined index: HTTP_ACCEPT_ENCODING
+    sup-008: Problem regarding new Project
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-5-5 (2011-04-03)
+
+    Issue 268: AJAX form should be disabled while its submission is being processed.
+    Issue 269: The max value of a field type DATE must be upper OR EQUAL than min value.
+    Issue 271: User should not be able to delete any attachment (including his owns) without "permission to remove files".
+
+Bug fixes integrated in MAIN_3-5-5 (2011-04-03)
+
+    Issue 265: Record State Change does not show the Fields
+    Issue 266: Scrolling is absent when modify text boxes in Chrome.
+    Issue 267: Selection in text boxes does not work in Chrome.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-5-4 (2011-03-27)
+
+    Issue 257: Clear Search Field after Search Results are displayed
+
+Bug fixes integrated in MAIN_3-5-4 (2011-03-27)
+
+    Issue 242: Export of project or template generates PHP errors when no group is involved in the export.
+    Issue 262: List items not staying when entered
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-5-3 (2011-03-18)
+
+    Issue 258: Fix in Version 3.5.2 to fix top comment button functionalty broke bottom comment box
+    Issue 259: & character in Template or Filter Name causes view corruption
+    Issue 260: Cyrillic filter names are cut in length.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-5-2 (2011-03-17)
+
+    Issue 246: PSQL Upgrade 3.3.x -> 3.4.x broken
+    Issue 251: Attempt to delete a record generates PHP error.
+    Issue 252: In some cases filters cannot be added to a view.
+    Issue 253: Error when displaying Metrics Page
+    Issue 254: Comments are not added to an Existing Issue when using Comments button at the top of the Issue Screen.
+    Issue 255: Standard Search no longer automatically displays Search Results Screen
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-5-1 (2011-03-14)
+
+    Issue 237: Redirection after password change
+    Issue 243: Replace "Change state" dialog with simple confirmation message in case of no fields in the state.
+
+Bug fixes integrated in MAIN_3-5-1 (2011-03-14)
+
+    Issue 241: Permanent redirect to particular page.
+    Issue 242: Export of project or template generates PHP errors when no group is involved in the export.
+    Issue 244: "Registered" role is ignored in state transitions.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-5-0 (2011-02-27)
+
+    Issue 30: State configuration: let user manually assign a group as the source for the responsible list.
+    Issue 236: UI component used for Configuration seems inconsistent against any other controls.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-4-0 (2011-02-22)
+
+    Issue 184: Support for floating point numbers
+
+Bug fixes integrated in MAIN_3-4-0 (2011-02-22)
+
+    Issue 229: etraxis doesn't work with php's output_handler = ob_gzhandler
+    Issue 230: MSSQL: "tbl_fields" rows exceed maximum allowed size
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-3-1 (2011-02-13)
+
+    Issue 206: Oldstyle "add comment" buttons
+
+Bug fixes integrated in MAIN_3-3-1 (2011-02-13)
+
+    Issue 209: Bug with changing states to a state with Date field
+    Issue 211: Automatically updating views
+    Issue 217: Wrong tab get selected after attaching file
+    Issue 225: Variable $delimiter appears only once.
+    Issue 226: Cannot modify header information - headers already sent by
+    Issue 228: Filter for "Off" checkbox fields returns only "On" ones.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-3-0 (2011-01-21)
+
+    Issue 189: Text box enhancements
+    Issue 197: Remaster some UI elements (tabs, buttons, modal dialogs).
+    Issue 198: New "Mars" theme.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-2-4 (2011-01-19)
+
+    Issue 202: etraxis doesn't ignore spaces in ldap admins list
+    Issue 203: Reassigning "assigned" state - wrong default value in "date" field
+    Issue 204: File Format error when opening etraxis.csv in Excel for OS X
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-2-3 (2011-01-08)
+
+    Issue 196: Remaster chart generation with some 3rd party library.
+
+Bug fixes integrated in MAIN_3-2-3 (2011-01-08)
+
+    Issue 190: IE ignores MIME type of downloading attachment
+    Issue 199: Variable $field_description was used before it was defined.
+    Issue 201: Attachment corrupts issue record
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-2-2 (2010-12-05)
+
+    Issue 187: GUI: record - reordering general information
+
+Bug fixes integrated in MAIN_3-2-2 (2010-12-05)
+
+    Issue 185: Checkbox of Recordlist not useable
+    Issue 186: Wrong translation of "Subject" tooltip.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-2-1 (2010-12-01)
+
+    Issue 175: Easier opening record in record table
+    Issue 178: GUI: Apply view
+
+Bug fixes integrated in MAIN_3-2-1 (2010-12-01)
+
+    Issue 174: Newly created user cannot change his password on first logon.
+    Issue 179: After default login, page does not allow navigating to any section other than Appearance page
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-2-0 (2010-11-27)
+
+    Issue 24: Add description/tooltip to fields
+    Issue 166: UI: replace alerts and confirms by jquery ui dialog boxes
+
+Bug fixes integrated in MAIN_3-2-0 (2010-11-27)
+
+    Issue 172: Notice: Undefine Index eTraxis_ThemeName in incognito mode
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bug fixes integrated in MAIN_3-1-4 (2010-11-26)
+
+    Issue 163: Settings tab needs password
+    Issue 164: datepicker only on last datefield
+    Issue 168: Cannot create subscriptions
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-1-3 (2010-11-23)
+
+    Issue 130: Default project/template when subrecord is being created.
+
+Bug fixes integrated in MAIN_3-1-3 (2010-11-23)
+
+    Issue 158: DatePicker implementation broken
+    Issue 159: diagnostic page does not show database connection problems when script execution time < database connect timeout
+    Issue 161: Stylesheets and scripts are not cached.
+    Issue 162: Stylesheets and scripts should not be compressed if client's browser doesn't support compression.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-1-2 (2010-11-21)
+
+    Issue 48: Show next state for each state in the list of states
+    Issue 155: Compress generated pages to reduce their size and loading time.
+
+Bug fixes integrated in MAIN_3-1-2 (2010-11-21)
+
+    Issue 154: Date picker is absent on postpone.
+    Issue 156: The default style sheet language must be specified when style attributes are used.
+    Issue 157: There should not be any white space at the start or end of an attribute's value.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-1-1 (2010-11-20)
+
+    Issue 126: Date component
+    Issue 140: Each user should have predefined "My records" view.
+
+Bug fixes integrated in MAIN_3-1-1 (2010-11-20)
+
+    Issue 141: Changing view to "No view" should disable all filters.
+    Issue 142: Newly created view should contain standard columns by default.
+    Issue 144: Markup validation errors - doesn't satisfy to XHTML 1.0
+    Issue 145: Undefined index: HTTP_ACCEPT_LANGUAGE
+    Issue 146: eTraxis 3.1.0 doesn't work on IIS
+    Issue 148: New Install of eTraxis on IIS + MsSQL DB Script error
+    Issue 151: LDAP login fails - MySQL error 1364: Field 'theme_name' doesn't have a default value
+    Issue 152: Parts of Email Subject gets enclosed by <bbcode></bbcode> tags
+    Issue 153: Can't determine valid "LOCALROOT"
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-1-0 (2010-11-16)
+
+    Issue 117: Themes support.
+    Issue 128: The login page should be localized according to the user's browser settings.
+
+Bug fixes integrated in MAIN_3-1-0 (2010-11-16)
+
+    Issue 127: No error message is displayed when past date was entered in a "date" field.
+    Issue 129: Do not show last searched text to anonymous user.
+    Issue 138: Maximum Min-Value for Date fields not inputable
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-0-4 (2010-11-14)
+
+    Issue 137: Add comma and dash as allowed characters for account login.
+
+Bug fixes integrated in MAIN_3-0-4 (2010-11-14)
+
+    Issue 134: Upper toolbar is displayed incorrectly using IE8
+    Issue 135: Markup validation errors - doesn't satisfy to XHTML 1.0
+    Issue 136: Textbox size is too large on Firefox.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-0-3 (2010-11-07)
+
+    Issue 118: GUI: Split buttons into logical groups
+    Issue 119: The active buttons are not different enough from inactive ones.
+    Issue 122: Company logo
+
+Bug fixes integrated in MAIN_3-0-3 (2010-11-07)
+
+    Issue 110: Confidential comments are not submitted.
+    Issue 111: Multiple parent records are not displayed.
+    Issue 120: Project's context menu should be disabled for non-admin users.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-0-2 (2010-11-03)
+
+    Issue 107: Add number of comments, attachments, and subrecords to related tabs of the record view page.
+
+Bug fixes integrated in MAIN_3-0-2 (2010-11-03)
+
+    Issue 108: Breadcrumbs are broken
+    Issue 109: Drop down icon on the context menu button is not centered in IE.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-0-1 (2010-11-02)
+
+    Issue 106: Change UI design
+
+Bug fixes integrated in MAIN_3-0-1 (2010-11-02)
+
+    Issue 87: The value "-1" not exportable
+    Issue 91: Clone record - responsibility lost
+    Issue 102: Attachments not downloadable
+    Issue 103: Delete views does not work
+    Issue 104: Right bracket is doubled in the list of responsibes.
+    Issue 105: PHP Notice: Undefined index: attachname in /src/records/create.php on line 268
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+New features integrated in MAIN_3-0-0 (2010-10-24)
+
+    Issue 62: Mark record as unread
+    Issue 67: Show current field values only
+    Issue 68: Group with all comments
+    Issue 69: Show reassign event in the events group
+
+Bug fixes integrated in MAIN_3-0-0 (2010-10-24)
+
+    Issue 11: BBcode // nested lists look broken
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
